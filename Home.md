@@ -2,4 +2,4 @@
 
 You will find here a set of pages helpful to make a spectral synthesis using pySSN code.
 
-* [Normalization](normalization.md)
+* [Normalization](Normalization-of-the-spectrum.md)
