@@ -31,5 +31,3 @@ Two files are created describing what has been done:
 * `help.dat` : gives the physical conditions (Te and nH) used to compute the line emissivities.
 
 `pySSN_model --abund_file=abunds.dat --ion_frac_file=50_-2_R_ionfrac.dat --phyat_file=liste_phyat_test1.dat --model_file=liste_model_test1.dat --norm_hbeta=10000 --ion_frac_min=0.0000000001`
-
-`touch liste_cosmetik_test1.dat`
