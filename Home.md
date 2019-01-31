@@ -1,4 +1,4 @@
-### Welcome to the pySSN wiki!
+# Welcome to the pySSN wiki!
 
 pySSN is a pythonic Spectral Synthesis for Nebulae, developped by:
 
