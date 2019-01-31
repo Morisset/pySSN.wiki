@@ -20,7 +20,7 @@ It creates a file named `abunds.dat` from Asplund 2009 data and Asplund data dep
 
 `pySSN_write_files -P -I -D -O --Teff=50 --logU=-2 --B=R`
 
-# GENERATE THE `liste_phyat` AND `liste_model` FILES
+# GENERATE THE `liste_phyat`, `liste_model` and `liste_cosmetik` FILES
 
 `pySSN_phyat --abund_file=abunds.dat --ion_frac_file=50_-2_R_ionfrac.dat --phy_cond_file=phy_cond.dat --outputcond_file=outputcond.dat --phyat_file=liste_phyat_test1.dat [--pynebdatafiles=pynebatomicdata.dat] [--ion_only='C_II']`
 
@@ -32,3 +32,4 @@ Two files are created describing what has been done:
 
 `pySSN_model --abund_file=abunds.dat --ion_frac_file=50_-2_R_ionfrac.dat --phyat_file=liste_phyat_test1.dat --model_file=liste_model_test1.dat --norm_hbeta=10000 --ion_frac_min=0.0000000001`
 
+`touch liste_cosmetik_test1.dat`
