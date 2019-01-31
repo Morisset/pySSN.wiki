@@ -12,6 +12,6 @@
 * Link this directory with the main program: 
 
 `pySSN_link2data /user/myname/pySSN_data/data`
-* Compile the fortran program: 
+* Compile the fortran program (this needs to be done after every update of pySSN, as the fortran code may have been changed): 
 
 `pySSN_compile --compiler=gfortran`
