@@ -4,8 +4,7 @@ It also requires PyNeb if you want to have reddening correction. [PyNeb site](ht
 
 pySSN is using Qt4, Qt5 is still not supported.
 
-PYTHON SETUP
-======
+### PYTHON SETUP
 
 If you want to run pySSN in a separate python installation 
 (because you will need python 2.7 and QT4 and you do not want to change your actual 
