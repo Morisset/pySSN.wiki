@@ -9,6 +9,7 @@ pySSN is a pythonic Spectral Synthesis for Nebulae, developped by:
 You will find on this wiki a set of pages helpful to make a spectral synthesis using pySSN code.
 
 ## The installation of pySSN :
-* 
+* [Installation](Installation)
+
 
 * [Normalization](Normalization-of-the-spectrum)
