@@ -14,6 +14,7 @@ You will find on this wiki a set of pages helpful to make a spectral synthesis u
 
 ## Setting up a new project, corresponding for example to a new observation:
 * [Creating the needed files, e.g. list_phyat and list_model](Setting-up-files-for-a-new-synthesis)
+* [Creating a basic init file for a synthesis](Running-basic-synthesis)
 
 ## Starting a new synthesis:
 * [Normalization](Normalization-of-the-spectrum)
