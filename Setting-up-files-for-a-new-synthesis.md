@@ -8,7 +8,7 @@ From a working directory:
 1. Define the output conditions. An example is obtained with `pySSN_write_files -O ` which generates a file named `outputcond.dat`.
 1. All these commands can be done simultaneously: `pySSN_write_files -P -I -D -O --Teff=50 --logU=-2 --B=R`
 
-### GENERATE THE `liste_phyat` AND `liste_model` FILES
+# GENERATE THE `liste_phyat` AND `liste_model` FILES
 
 `pySSN_phyat --abund_file=abunds.dat --ion_frac_file=50_-2_R_ionfrac.dat --phy_cond_file=phy_cond.dat --outputcond_file=outputcond.dat --phyat_file=liste_phyat_test1.dat [--pynebdatafiles=pynebatomicdata.dat] [--ion_only='C_II']`
 
