@@ -13,3 +13,12 @@ Define for example test1_init.py (in this case we do NOT read any observed spect
 From command line in a terminal, you can run this synthesis by:
 
 `pySSN -f test1_init.py`
+
+The init file is optional. If not given, the program will first ask you for one.
+
+You can also call pySSN from within a python session:
+
+	from pyssn.qt.pyssn_qt import main_loc
+	sp = main_loc('./test1_init.py')
+
+You can interact with sp which is the object containing the synthesis.
