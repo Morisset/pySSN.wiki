@@ -1,6 +1,7 @@
 ### RUN SYNTHESIS
 
-Define for example test1_init.py (in this case we do NOT read any observed spectrum):
+Define for example test1_init.py (the string "_init_" is mandatory). 
+In this case we do NOT read any observed spectrum:
 
 	spectr_obs = None
 	limit_sp = (4000, 7000)
