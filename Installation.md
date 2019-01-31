@@ -1,4 +1,4 @@
-*** INSTALLATION OF PYSSN (DO IT ONLY ONCE)
+### INSTALLATION OF PYSSN (DO IT ONLY ONCE)
 
 1. Install the last version (development one) of PyNeb by `pip install -U git+https://github.com/Morisset/PyNeb_devel.git`. You will need the Chianti database installed (`http://www.chiantidatabase.org/download/CHIANTI_8.0.6_data.tar.gz`) and the environment variable XUVTOP pointing to it.
 1. Install the distribution by `pip install -U git+https://github.com/Morisset/pySSN.git`
