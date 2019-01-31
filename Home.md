@@ -10,10 +10,10 @@ You will find on this wiki a set of pages helpful to make a spectral synthesis u
 
 ## The installation of pySSN:
 * [Python set up and dependencies](Dependencies)
-* [Installation](Installation)
+* [Installation of pySSN (done only once)](Installation)
 
-## Setting up a new project:
-* [Creating the needed files](Setting-up-files-for-a-new-synthesis)
+## Setting up a new project, corresponding for example to a new observation:
+* [Creating the needed files, e.g. list_phyat and list_model](Setting-up-files-for-a-new-synthesis)
 
-## Starting a new synthesys:
+## Starting a new synthesis:
 * [Normalization](Normalization-of-the-spectrum)
