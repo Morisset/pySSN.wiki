@@ -7,7 +7,7 @@
 * Install the pySSN distribution:
 
 `pip install -U git+https://github.com/Morisset/pySSN.git`
-* Download the data file (107Mo) from http://3mdb.astro.unam.mx/~morisset/data.tgz
+* Download the data file (107Mo) from http://3mdb.astro.unam.mx/~morisset/data_pySSN.tgz
 * Uncompress it somewhere, e.g. /user/myname/pySSN_data/
 * Link this directory with the main program: 
 
