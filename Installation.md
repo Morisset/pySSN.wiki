@@ -15,3 +15,5 @@
 * Compile the fortran program (this needs to be done after every update of pySSN, as the fortran code may have been changed): 
 
 `pySSN_compile --compiler=gfortran`
+
+To install gfortran on OSX, visit https://github.com/fxcoudert/gfortran-for-macOS/releases
